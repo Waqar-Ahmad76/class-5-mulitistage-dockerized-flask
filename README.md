@@ -7,6 +7,7 @@ The app is a simple visit counter: every page load is stored as a row in Postgre
 Built as the final project of my Cloud & DevOps hands-on practice (Class 5: Docker Volumes, Multi-Stage Builds & Docker Compose).
 
 ---
+**LinkedIn Post** [Here](https://lnkd.in/p/dD6hf46Z)
 
 ## Architecture
 
